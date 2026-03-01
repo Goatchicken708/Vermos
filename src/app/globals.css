@@ -103,9 +103,9 @@
   --card-yellow: #FCE7A0;
 
   /* ─── Text (Dark on light) ─────────────────────────────── */
-  --text-primary: #101114;
-  --text-secondary: #6E727A;
-  --text-muted: #9DA1A9;
+  --text-primary: #050505;
+  --text-secondary: #2c3338;
+  --text-muted: #535e66;
 
   /* ─── Borders ──────────────────────────────────────────── */
   --border: rgba(16, 17, 20, 0.08);
