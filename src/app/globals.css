@@ -758,6 +758,11 @@ h6 {
   box-shadow: 0 4px 16px rgba(255, 106, 61, 0.12);
 }
 
+/* ─── Back Link ──────────────────────────────────────────────── */
+.back-link:hover {
+  color: var(--accent-coral) !important;
+}
+
 /* ─── Navbar (Kimi) ──────────────────────────────────────────── */
 .navbar {
   position: absolute;

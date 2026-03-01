@@ -1,11 +1,7 @@
-import type { Metadata } from 'next';
+'use client';
+
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-
-export const metadata: Metadata = {
-    title: 'Contact — Vermos',
-    description: 'Get in touch with the Vermos team. Suggest a tool, report an issue, or just say hi.',
-};
 
 export default function ContactPage() {
     return (

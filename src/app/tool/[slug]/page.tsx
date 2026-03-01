@@ -40,13 +40,11 @@ export default async function ToolPage({ params }: Props) {
             <main style={{ maxWidth: 860, margin: '0 auto', padding: '48px 24px 80px' }}>
 
                 {/* Back */}
-                <Link href="/" id="back-to-tools-link" style={{
+                <Link href="/" id="back-to-tools-link" className="back-link" style={{
                     display: 'inline-flex', alignItems: 'center', gap: '6px',
                     color: 'var(--text-muted)', fontSize: '0.87rem', textDecoration: 'none',
                     marginBottom: 36, transition: 'color 0.2s',
                 }}
-                    onMouseEnter={e => (e.currentTarget.style.color = 'var(--accent-2)')}
-                    onMouseLeave={e => (e.currentTarget.style.color = 'var(--text-muted)')}
                 >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                         <polyline points="15 18 9 12 15 6" />
