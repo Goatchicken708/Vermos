@@ -1,26 +1,1110 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── SF Pro Display (Headings) ──────────────────────────────── */
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SF-Pro-Display-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SF-Pro-Display-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── Helvetica (Headings) ──────────────────────────────── */
+@font-face {
+  font-family: 'Helvetica';
+  src: url('/fonts/Helvetica-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url('/fonts/Helvetica.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url('/fonts/Helvetica-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── Segoe UI (Body) ─────────────────────────────────────── */
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/segoeuil.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/segoeui.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/seguisb.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/segoeuib.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════
+   VERMOS — Kimi Light Theme + Polidario Liquid Glass
+   ═══════════════════════════════════════════════════════════════ */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* ─── Icy White Background ──────────────────────────────── */
+  --bg-primary: #F1FAFE;
+  --bg-card: #ffffff;
+
+  /* ─── Accent Colors ────────────────────────────────────── */
+  --accent-coral: #FF6A3D;
+  --accent-coral-hover: #e55a2f;
+  --accent-blue: #0096C7;
+  --accent-purple: #5856d6;
+
+  /* ─── Kimi Pastel Card Colors ──────────────────────────── */
+  --card-blue: #A8C5FF;
+  --card-mint: #B8E8DA;
+  --card-lavender: #D7C9F5;
+  --card-peach: #FFD7C5;
+  --card-yellow: #FCE7A0;
+
+  /* ─── Text (Dark on light) ─────────────────────────────── */
+  --text-primary: #101114;
+  --text-secondary: #6E727A;
+  --text-muted: #9DA1A9;
+
+  /* ─── Borders ──────────────────────────────────────────── */
+  --border: rgba(16, 17, 20, 0.08);
+  --border-hover: rgba(16, 17, 20, 0.16);
+
+  /* ─── Radii ────────────────────────────────────────────── */
+  --radius-card: 28px;
+  --radius-btn: 999px;
+
+  /* ─── Liquid Glass Tokens ───────────────────────────────── */
+  --glass-shadow: drop-shadow(-2px -4px 16px rgba(95, 143, 138, 0.25));
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-bg-hover: rgba(255, 255, 255, 0.25);
+  --glass-border: rgba(255, 255, 255, 0.7);
+  --glass-inset: inset 2px 2px 0px -1px rgba(255, 255, 255, 0.8),
+    inset 0 0 10px 1px rgba(255, 255, 255, 0.4);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ─── Base ───────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  background: linear-gradient(135deg, #F2FCFB 0%, #E3F7F5 25%, #C7F0EC 50%, #96E0D9 80%, #5F8F8A 100%) fixed;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-coral);
+}
+
+/* ─── Grain Overlay (Kimi) ───────────────────────────────────── */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+/* ─── Dotted Grid (Kimi) ─────────────────────────────────────── */
+.dotted-grid {
+  background-image: radial-gradient(circle, rgba(16, 17, 20, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LIQUID GLASS EFFECT — Polidario
+   Uses SVG feTurbulence displacement map + backdrop blur + inner glow
+   ═══════════════════════════════════════════════════════════════ */
+
+.liquid-glass {
+  position: relative;
+  border-radius: var(--radius-card);
+  filter: var(--glass-shadow);
+  backdrop-filter: brightness(1.05) blur(2px) url(#liquidGlassFilter);
+  -webkit-backdrop-filter: brightness(1.05) blur(2px) url(#liquidGlassFilter);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.liquid-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  box-shadow: var(--glass-inset);
+  pointer-events: none;
+}
+
+/* ─── Card Shadow (Kimi) ─────────────────────────────────────── */
+.card-shadow {
+  box-shadow: 0 18px 40px rgba(16, 17, 20, 0.06);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TOOL CARD — white bg + liquid glass hover
+   ═══════════════════════════════════════════════════════════════ */
+
+.tool-card {
+  background: var(--glass-bg);
+  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+  filter: var(--glass-shadow);
+  backdrop-filter: blur(28px) brightness(1.1) saturate(1.2);
+  -webkit-backdrop-filter: blur(28px) brightness(1.1) saturate(1.2);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tool-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--glass-inset);
+  pointer-events: none;
+}
+
+.tool-card:hover {
+  transform: translateY(-6px);
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Subtle top highlight on hover */
+.tool-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-coral), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.tool-card:hover::after {
+  opacity: 1;
+}
+
+/* hide old shine div */
+.tool-card-shine {
+  display: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BUTTONS — Kimi coral + liquid glass ghost
+   ═══════════════════════════════════════════════════════════════ */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: var(--radius-btn);
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: 1px solid var(--glass-border);
+  outline: none;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
+  backdrop-filter: blur(24px) brightness(1.05);
+  -webkit-backdrop-filter: blur(24px) brightness(1.05);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(95, 143, 138, 0.2);
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--glass-inset);
+  pointer-events: none;
+}
+
+.btn-primary:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px) scale(1.03);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 12px 32px rgba(95, 143, 138, 0.3);
+}
+
+.btn-primary:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: var(--radius-btn);
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  transition: all 0.22s ease;
+  background: var(--text-primary);
+  color: #fff;
+}
+
+.btn-dark:hover {
+  background: #2a2d35;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(16, 17, 20, 0.2);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: var(--radius-btn);
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  outline: none;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(16px) brightness(1.02);
+  -webkit-backdrop-filter: blur(16px) brightness(1.02);
+  box-shadow: 0 2px 8px rgba(95, 143, 138, 0.1);
+}
+
+.btn-ghost::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 1px 1px 0px 0px rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+.btn-ghost:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(95, 143, 138, 0.2);
+}
+
+/* Liquid glass button — uses the SVG filter + frosted look */
+.btn-liquid-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: var(--radius-btn);
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.45);
+  filter: var(--glass-shadow);
+  backdrop-filter: brightness(1.05) blur(6px) url(#liquidGlassFilter);
+  -webkit-backdrop-filter: brightness(1.05) blur(6px) url(#liquidGlassFilter);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-liquid-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--glass-inset);
+  pointer-events: none;
+}
+
+.btn-liquid-glass:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* ─── Tag Pill ───────────────────────────────────────────────── */
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  background: rgba(16, 17, 20, 0.05);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+/* ─── Category Badge (Kimi + Glass) ──────────────────────────── */
+.category-badge {
+  padding: 8px 18px;
+  border-radius: 16px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-primary);
+  font-family: 'Helvetica', -apple-system, sans-serif;
+  white-space: nowrap;
+  backdrop-filter: blur(16px) brightness(1.05);
+  -webkit-backdrop-filter: blur(16px) brightness(1.05);
+  box-shadow: 0 2px 6px rgba(95, 143, 138, 0.15);
+}
+
+.category-badge:hover {
+  border-color: rgba(255, 255, 255, 0.8);
+  background: var(--glass-bg-hover);
+  box-shadow: 0 4px 16px rgba(95, 143, 138, 0.25);
+}
+
+.category-badge.active {
+  background: rgba(255, 255, 255, 0.4);
+  border-color: #ffffff;
+  color: #000;
+  box-shadow: inset 1px 1px 0px 0px rgba(255, 255, 255, 0.6),
+    0 4px 16px rgba(95, 143, 138, 0.3);
+}
+
+/* ─── Search (Kimi) ──────────────────────────────────────────── */
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 18px 24px 18px 48px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(24px) brightness(1.05);
+  -webkit-backdrop-filter: blur(24px) brightness(1.05);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', -apple-system, sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 24px rgba(95, 143, 138, 0.15);
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-input:focus {
+  border-color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 32px rgba(95, 143, 138, 0.3);
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+  transition: color 0.2s;
+}
+
+.search-wrapper:focus-within .search-icon {
+  color: var(--accent-coral);
+}
+
+.stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  background: var(--card-lavender);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-family: 'SF Pro Display', -apple-system, sans-serif;
+}
+
+/* ─── Section Label (Kimi) ───────────────────────────────────── */
+.section-label {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* ─── Carousel (Kimi + Glass hover) ──────────────────────────── */
+.carousel-reel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 0 16px;
+  scrollbar-width: none;
+}
+
+.carousel-reel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  border-radius: 22px;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(28px) brightness(1.1) saturate(1.2);
+  -webkit-backdrop-filter: blur(28px) brightness(1.1) saturate(1.2);
+  position: relative;
+  overflow: hidden;
+  filter: var(--glass-shadow);
+}
+
+.carousel-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--glass-inset);
+  pointer-events: none;
+}
+
+.carousel-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.carousel-card:hover::after {
+  opacity: 1;
+}
+
+.carousel-card:hover {
+  transform: translateY(-4px);
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-arrow {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(12px) brightness(1.05);
+  -webkit-backdrop-filter: blur(12px) brightness(1.05);
+  box-shadow: 0 4px 12px rgba(95, 143, 138, 0.15);
+}
+
+.carousel-arrow:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.9);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(95, 143, 138, 0.25);
+}
+
+/* ─── Features Grid (Kimi 3-column + liquid glass) ───────────── */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  border-radius: var(--radius-card);
+  padding: 32px 24px;
+  text-align: center;
+  transition: all 0.35s ease;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 24px rgba(16, 17, 20, 0.04);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Liquid glass effect on feature cards */
+.feature-card.liquid-glass {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(16, 17, 20, 0.1);
+}
+
+/* ─── Icon Boxes (Kimi pastel) ───────────────────────────────── */
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.icon-box-blue {
+  background: var(--card-blue);
+  color: #3366aa;
+}
+
+.icon-box-mint {
+  background: var(--card-mint);
+  color: #2a7a5a;
+}
+
+.icon-box-lavender {
+  background: var(--card-lavender);
+  color: #6b4db5;
+}
+
+.icon-box-peach {
+  background: var(--card-peach);
+  color: #c4592a;
+}
+
+.icon-box-yellow {
+  background: var(--card-yellow);
+  color: #a38820;
+}
+
+/* ─── Newsletter Section (Kimi peach) ────────────────────────── */
+.newsletter-card {
+  background: linear-gradient(135deg, var(--card-peach), #FFF0E8);
+  border: 1.5px solid rgba(255, 106, 61, 0.2);
+  border-radius: var(--radius-card);
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-coral), transparent);
+  opacity: 0.5;
+}
+
+/* ─── Glass Input ────────────────────────────────────────────── */
+.glass-input {
+  padding: 14px 20px;
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', -apple-system, sans-serif;
+}
+
+.glass-input::placeholder {
+  color: var(--text-muted);
+}
+
+.glass-input:focus {
+  border-color: var(--accent-coral);
+  box-shadow: 0 4px 16px rgba(255, 106, 61, 0.12);
+}
+
+/* ─── Navbar (Kimi) ──────────────────────────────────────────── */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 0 40px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(28px) saturate(1.2);
+  -webkit-backdrop-filter: blur(28px) saturate(1.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(32px) saturate(1.2);
+  -webkit-backdrop-filter: blur(32px) saturate(1.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ─── Footer (Kimi dark) ─────────────────────────────────────── */
+.footer {
+  background: #0B0D10;
+  color: #F6F7FA;
+  padding: 64px 40px 32px;
+}
+
+.footer-heading {
+  font-family: 'SF Pro Display', -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 16px;
+  margin-top: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #F6F7FA;
+}
+
+.footer-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.6);
+  transition: all 0.2s ease;
+}
+
+.footer-social-icon:hover {
+  background: rgba(255, 106, 61, 0.15);
+  border-color: var(--accent-coral);
+  color: #F6F7FA;
+  transform: translateY(-2px);
+}
+
+/* ─── Grid ───────────────────────────────────────────────────── */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(292px, 1fr));
+  gap: 20px;
+}
+
+/* ─── Tool Logo ──────────────────────────────────────────────── */
+.tool-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  object-fit: contain;
+  background: rgba(16, 17, 20, 0.04);
+  padding: 7px;
+  border: 1.5px solid var(--border);
+  flex-shrink: 0;
+}
+
+/* ─── Animations ─────────────────────────────────────────────── */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.5s ease forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.4s ease forwards;
+}
+
+/* ─── Splash Page (keeps its own green theme) ────────────────── */
+.splash-container {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  background-color: #b5d4be;
+  transition: background-color 1.2s ease;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.splash-container.splash-transitioning {
+  background-color: var(--bg-primary);
+}
+
+.splash-content {
+  padding-left: 8%;
+  position: relative;
+  z-index: 1;
+}
+
+.splash-hidden {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+.splash-entered {
+  animation: splash-enter 0.8s ease forwards;
+}
+
+.splash-animating {
+  animation: splash-slide-out 2s ease forwards !important;
+}
+
+.splash-animating .splash-title {
+  animation: splash-title-fade 1.5s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.splash-animating .splash-subtitle {
+  animation: splash-subtitle-fade 1.5s ease forwards;
+  animation-delay: 0.2s;
+}
+
+.splash-animating .splash-cta {
+  animation: splash-btn-fade 2s ease forwards;
+  border-radius: 30px;
+}
+
+.splash-title {
+  font-family: 'SF Pro Display', -apple-system, sans-serif;
+  font-weight: 900;
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 0.95;
+  color: #1a1a2e;
+  letter-spacing: -3px;
+  margin: 0 0 20px;
+}
+
+.splash-subtitle-section {
+  margin-left: clamp(40px, 8vw, 260px);
+  margin-top: 30px;
+}
+
+.splash-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.5rem, 4vw, 2.8rem);
+  color: #2d4263;
+  margin: 0 0 24px;
+}
+
+.splash-cta {
+  background-color: #8cb8f8;
+  color: #2d4263;
+  padding: 18px 80px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'SF Pro Display', -apple-system, sans-serif;
+}
+
+.splash-cta:hover {
+  background-color: #7aaaf0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.splash-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.splash-particle {
+  position: absolute;
+  background: rgba(108, 99, 255, 0.15);
+  border-radius: 50%;
+  animation: splash-float 6s ease-in-out infinite;
+}
+
+@keyframes splash-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes splash-slide-out {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  60% {
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translateX(600px);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-title-fade {
+  0% {
+    color: #1a1a2e;
+    opacity: 1;
+  }
+
+  50% {
+    color: #6b7a6e;
+  }
+
+  100% {
+    color: #9aa89c;
+    opacity: 0;
+  }
+}
+
+@keyframes splash-subtitle-fade {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes splash-btn-fade {
+  0% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 0.7;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes splash-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.3;
+  }
+
+  50% {
+    transform: translateY(-40px);
+    opacity: 0.7;
+  }
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .carousel-card {
+    flex: 0 0 260px;
+  }
+
+  .footer {
+    padding: 32px 20px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .carousel-card {
+    flex: 0 0 240px;
+  }
 }

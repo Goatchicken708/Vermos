@@ -1,0 +1,263 @@
+[
+    {
+        "slug": "github-copilot",
+        "name": "GitHub Copilot",
+        "description": "AI pair programmer that helps you write code faster with whole-line & full-function completions right in your editor.",
+        "category": "AI",
+        "tags": [
+            "AI",
+            "code completion",
+            "productivity"
+        ],
+        "logo": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+        "website": "https://github.com/features/copilot"
+    },
+    {
+        "slug": "vercel",
+        "name": "Vercel",
+        "description": "The platform for frontend developers, providing speed and reliability. Deploy instantly with zero configuration.",
+        "category": "Deployment",
+        "tags": [
+            "deployment",
+            "hosting",
+            "CI/CD"
+        ],
+        "logo": "https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png",
+        "website": "https://vercel.com"
+    },
+    {
+        "slug": "tailwindcss",
+        "name": "Tailwind CSS",
+        "description": "A utility-first CSS framework packed with classes that can be composed to build any design, directly in your markup.",
+        "category": "CSS",
+        "tags": [
+            "CSS",
+            "design",
+            "framework"
+        ],
+        "logo": "https://tailwindcss.com/_next/static/media/tailwindcss-mark.3c5441fc7a190fb1800d4a5c7f07ba4b1345a9c8.svg",
+        "website": "https://tailwindcss.com"
+    },
+    {
+        "slug": "figma",
+        "name": "Figma",
+        "description": "Collaborative design tool for building meaningful products. The go-to UI/UX design platform for modern teams.",
+        "category": "Design",
+        "tags": [
+            "design",
+            "UI",
+            "collaboration"
+        ],
+        "logo": "https://cdn.sanity.io/images/599r6htc/localized/46a76c802176eb17b04e12108de7e7e0f3736dc6-1024x1024.png",
+        "website": "https://figma.com"
+    },
+    {
+        "slug": "vscode",
+        "name": "VS Code",
+        "description": "Free, open-source code editor with a rich ecosystem of extensions. The most popular editor for web developers.",
+        "category": "Editor",
+        "tags": [
+            "editor",
+            "IDE",
+            "open-source"
+        ],
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png",
+        "website": "https://code.visualstudio.com"
+    },
+    {
+        "slug": "postman",
+        "name": "Postman",
+        "description": "API platform for building and using APIs. Simplifies each step of the API lifecycle and streamlines collaboration.",
+        "category": "API",
+        "tags": [
+            "API",
+            "testing",
+            "REST"
+        ],
+        "logo": "https://www.svgrepo.com/show/354202/postman-icon.svg",
+        "website": "https://postman.com"
+    },
+    {
+        "slug": "supabase",
+        "name": "Supabase",
+        "description": "Open source Firebase alternative. Start your project with a Postgres database, auth, and real-time subscriptions.",
+        "category": "Database",
+        "tags": [
+            "database",
+            "auth",
+            "open-source",
+            "backend"
+        ],
+        "logo": "https://supabase.com/dashboard/img/supabase-logo.svg",
+        "website": "https://supabase.com"
+    },
+    {
+        "slug": "nextjs",
+        "name": "Next.js",
+        "description": "The React framework for the web. Build full-stack web apps with server components, routing, and more.",
+        "category": "React",
+        "tags": [
+            "React",
+            "framework",
+            "full-stack"
+        ],
+        "logo": "https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png",
+        "website": "https://nextjs.org"
+    },
+    {
+        "slug": "prisma",
+        "name": "Prisma",
+        "description": "Next-generation Node.js and TypeScript ORM with auto-generated type-safe client for your database.",
+        "category": "Database",
+        "tags": [
+            "ORM",
+            "database",
+            "TypeScript"
+        ],
+        "logo": "https://www.svgrepo.com/show/374002/prisma.svg",
+        "website": "https://prisma.io"
+    },
+    {
+        "slug": "framer-motion",
+        "name": "Framer Motion",
+        "description": "Production-ready motion library for React. Create animations and gestures with a simple declarative syntax.",
+        "category": "Animation",
+        "tags": [
+            "animation",
+            "React",
+            "motion"
+        ],
+        "logo": "https://www.svgrepo.com/show/452217/framer.svg",
+        "website": "https://framer.com/motion"
+    },
+    {
+        "slug": "docker",
+        "name": "Docker",
+        "description": "Containerize your apps to ensure they run the same everywhere. Industry standard for DevOps and microservices.",
+        "category": "DevOps",
+        "tags": [
+            "containers",
+            "DevOps",
+            "deployment"
+        ],
+        "logo": "https://www.svgrepo.com/show/303231/docker-logo.svg",
+        "website": "https://docker.com"
+    },
+    {
+        "slug": "shadcn-ui",
+        "name": "shadcn/ui",
+        "description": "Beautifully designed components built with Radix UI and Tailwind CSS. Copy and paste into your apps.",
+        "category": "CSS",
+        "tags": [
+            "UI components",
+            "Tailwind",
+            "React"
+        ],
+        "logo": "https://avatars.githubusercontent.com/u/139895814?s=200&v=4",
+        "website": "https://ui.shadcn.com"
+    },
+    {
+        "slug": "stripe",
+        "name": "Stripe",
+        "description": "Financial infrastructure for the internet. Accept payments, send payouts, and manage your business online.",
+        "category": "API",
+        "tags": [
+            "payments",
+            "API",
+            "fintech"
+        ],
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/512px-Stripe_Logo%2C_revised_2016.svg.png",
+        "website": "https://stripe.com"
+    },
+    {
+        "slug": "cursor",
+        "name": "Cursor",
+        "description": "The AI-first code editor. Built on VS Code with deeply integrated AI for editing, generating, and chatting about code.",
+        "category": "AI",
+        "tags": [
+            "AI",
+            "editor",
+            "code completion"
+        ],
+        "logo": "https://cursor.sh/brand/icon.svg",
+        "website": "https://cursor.sh"
+    },
+    {
+        "slug": "linear",
+        "name": "Linear",
+        "description": "The issue tracker built for high-performance teams. Streamline software projects, sprints, tasks, and bug tracking.",
+        "category": "Productivity",
+        "tags": [
+            "project management",
+            "issues",
+            "sprints"
+        ],
+        "logo": "https://linear.app/favicon.ico",
+        "website": "https://linear.app"
+    },
+    {
+        "slug": "resend",
+        "name": "Resend",
+        "description": "The email API for developers. Send transactional emails at scale with a simple API and beautiful dashboard.",
+        "category": "API",
+        "tags": [
+            "email",
+            "API",
+            "transactional"
+        ],
+        "logo": "https://resend.com/static/app/favicon.png",
+        "website": "https://resend.com"
+    },
+    {
+        "slug": "claude",
+        "name": "Claude",
+        "description": "Anthropic's AI assistant with a large context window. Great for code review, writing, and analysis tasks.",
+        "category": "AI",
+        "tags": [
+            "AI",
+            "LLM",
+            "assistant"
+        ],
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/512px-Claude_AI_logo.svg.png",
+        "website": "https://claude.ai"
+    },
+    {
+        "slug": "react-query",
+        "name": "TanStack Query",
+        "description": "Powerful asynchronous state management for TS/JS, React, Vue, Solid. Fetching, caching, and syncing server state.",
+        "category": "React",
+        "tags": [
+            "React",
+            "data fetching",
+            "state management"
+        ],
+        "logo": "https://tanstack.com/favicon.ico",
+        "website": "https://tanstack.com/query"
+    },
+    {
+        "slug": "lucide",
+        "name": "Lucide Icons",
+        "description": "Beautiful & consistent open-source icon library. 1000+ icons available as SVG or React components.",
+        "category": "Icons",
+        "tags": [
+            "icons",
+            "SVG",
+            "React"
+        ],
+        "logo": "https://lucide.dev/logo.light.svg",
+        "website": "https://lucide.dev"
+    },
+    {
+        "slug": "planetscale",
+        "name": "PlanetScale",
+        "description": "MySQL-compatible serverless database platform built on Vitess. Branches, schema changes, and massive scale.",
+        "category": "Database",
+        "tags": [
+            "database",
+            "MySQL",
+            "serverless"
+        ],
+        "logo": "https://planetscale.com/favicon.ico",
+        "website": "https://planetscale.com"
+    }
+]

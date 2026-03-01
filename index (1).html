@@ -1,0 +1,354 @@
+
+
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kay Van Hans - Contemporary Artist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Arial+Black&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        .hero-title {
+            font-family: Arial Black, sans-serif;
+            font-size: 140px;
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -3px;
+        }
+        .section-title {
+            font-family: Arial Black, sans-serif;
+            font-size: 100px;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -2px;
+        }
+        .footer-title {
+            font-family: Arial Black, sans-serif;
+            font-size: 36px;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+        .nav-btn {
+            border: 1px solid black;
+            border-radius: 9999px;
+            padding: 8px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .nav-btn:hover {
+            background: black;
+            color: white;
+        }
+        .show-btn {
+            border: 1px solid black;
+            padding: 8px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .show-btn:hover {
+            background: black;
+            color: white;
+        }
+        .subscribe-btn {
+            border: 1px solid black;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .subscribe-btn:hover {
+            background: black;
+            color: white;
+        }
+        .arrow-down-right {
+            font-family: Arial Black, sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+        }
+        .large-arrow {
+            font-family: Arial Black, sans-serif;
+            font-size: 180px;
+            font-weight: 900;
+            line-height: 0.8;
+        }
+        .product-card {
+            background: linear-gradient(to bottom, #e8e8e8 0%, #f5f5f5 100%);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white z-50 px-8 py-4 flex items-center justify-between">
+        <div class="text-base font-bold tracking-tight">@KAY.V.H</div>
+        <div class="flex items-center gap-3">
+            <span class="text-sm mr-2">Adarsh M</span>
+            <button class="nav-btn">WORK</button>
+            <button class="nav-btn">STORE</button>
+            <button class="nav-btn">BIOGRAPHY</button>
+            <button class="nav-btn">CONTACT</button>
+            <div class="w-9 h-9 border border-black rounded-full flex items-center justify-center text-sm font-semibold ml-1 cursor-pointer">0</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="min-h-screen px-8 pt-12 pb-8 relative">
+            <h1 class="hero-title text-black">
+                KAY VAN<br>HANS
+            </h1>
+            
+            <div class="absolute right-8 top-1/2 transform -translate-y-1/2 max-w-sm">
+                <p class="text-base font-medium tracking-wide leading-relaxed">SAN FRANCISCO BASED<br>CONTEMPORARY ARTIST.</p>
+                <div class="arrow-down-right mt-4">↘</div>
+            </div>
+            
+            <div class="absolute right-8 bottom-8">
+                <img src="https://placehold.co/220x280/0d4f5c/d97706?text=Tiger+Stripes" alt="Abstract art with orange tiger-like stripe pattern on dark teal blue background" class="w-52 h-64 object-cover shadow-lg">
+            </div>
+        </section>
+
+        <!-- Current Exhibitions Section -->
+        <section class="px-8 py-20">
+            <h2 class="section-title text-black mb-4">
+                CURRENT
+            </h2>
+            <h2 class="section-title text-black flex items-end gap-4 mb-20">
+                EXHIBITIONS <span class="arrow-down-right">↘</span>
+            </h2>
+            
+            <div class="flex flex-wrap gap-8">
+                <!-- Exhibition 1 - VOID (Right side, larger) -->
+                <div class="flex-1 min-w-[400px]">
+                    <img src="https://placehold.co/450x550/c92a2a/f8f8f8?text=White+Organic+Lines" alt="Abstract art with white organic flowing lines resembling a plant or fern on vibrant red background" class="w-full h-auto object-cover">
+                    <div class="flex justify-between items-center mt-4">
+                        <h3 class="text-xl font-bold tracking-wide">VOID</h3>
+                        <button class="show-btn">SHOW</button>
+                    </div>
+                </div>
+
+                <!-- Exhibition 2 - THIRTY THREE (Left side) -->
+                <div class="flex-1 min-w-[350px]">
+                    <img src="https://placehold.co/400x520/faf8f5/000000?text=Three+Shapes" alt="Minimalist abstract art with orange rounded rectangle at top, black rounded rectangle in middle, and blue rounded rectangle at bottom on cream white background" class="w-full h-auto object-cover">
+                    <div class="flex justify-between items-center mt-4">
+                        <h3 class="text-xl font-bold tracking-wide">THIRTY THREE</h3>
+                        <button class="show-btn">SHOW</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exhibition 3 - FRAGILE CONCRETE (Centered) -->
+            <div class="max-w-lg mx-auto mt-16">
+                <img src="https://placehold.co/450x450/f5f5f5/1a1a1a?text=Sphere+Shadow" alt="Black and white abstract art featuring a small sphere and large curved dark shapes creating dramatic shadows and depth" class="w-full h-auto object-cover">
+                <div class="flex justify-between items-center mt-4">
+                    <h3 class="text-xl font-bold tracking-wide">FRAGILE CONCRETE</h3>
+                    <button class="show-btn">SHOW</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buy Now / Products Section -->
+        <section class="px-8 py-20">
+            <div class="flex justify-end mb-16">
+                <h2 class="section-title text-black flex items-end gap-4">
+                    BUY NOW <span class="arrow-down-right" style="transform: scaleX(-1);">↘</span>
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-6">
+                <!-- Product 1 -->
+                <div class="cursor-pointer group">
+                    <div class="product-card aspect-square flex items-center justify-center p-8">
+                        <img src="https://placehold.co/280x220/e07850/c92a2a?text=Red+Leaves" alt="Abstract art with red leaf or petal shapes scattered on orange background" class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                    </div>
+                    <h3 class="mt-4 text-base font-medium text-gray-500">I'M A PRODUCT</h3>
+                    <p class="text-base mt-1">₹930.00</p>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="cursor-pointer group">
+                    <div class="product-card aspect-square flex items-center justify-center p-8">
+                        <img src="https://placehold.co/260x320/8b9dc3/1a365d?text=Blue+Composition" alt="Abstract art with large blue rectangle, black curved shape, and peach/salmon colored bottom section on light background" class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                    </div>
+                    <h3 class="mt-4 text-base font-medium text-gray-500">I'M A PRODUCT</h3>
+                    <p class="text-base mt-1">₹930.00</p>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="cursor-pointer group">
+                    <div class="product-card aspect-square flex items-center justify-center p-8">
+                        <img src="https://placehold.co/280x320/8b9dc3/4a5568?text=Gray+Blue+Orange" alt="Abstract art with blue and gray geometric shapes with orange accent element" class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                    </div>
+                    <h3 class="mt-4 text-base font-medium text-gray-500">I'M A PRODUCT</h3>
+                    <p class="text-base mt-1"><span class="line-through text-gray-400 mr-2">₹930.00</span>₹800.00</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="px-8 pt-16 pb-8 border-t border-gray-200 relative">
+            <div class="grid grid-cols-12 gap-8 mb-20">
+                <!-- Studio -->
+                <div class="col-span-3">
+                    <h4 class="font-bold text-base mb-6 tracking-wide">STUDIO</h4>
+                    <p class="text-gray-800 text-sm leading-relaxed">500 Terry Francine St</p>
+                    <p class="text-gray-800 text-sm leading-relaxed">San Francisco, CA 94158</p>
+                </div>
+
+                <!-- Policy -->
+                <div class="col-span-3">
+                    <h4 class="font-bold text-base mb-6 tracking-wide">POLICY</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-800 text-sm underline hover:text-black">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-800 text-sm underline hover:text-black">Shipping Policy</a></li>
+                        <li><a href="#" class="text-gray-800 text-sm underline hover:text-black">Refund Policy</a></li>
+                        <li><a href="#" class="text-gray-800 text-sm underline hover:text-black">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-gray-800 text-sm underline hover:text-black">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subscribe -->
+                <div class="col-span-6">
+                    <h4 class="font-bold text-base mb-6 tracking-wide">SUBSCRIBE</h4>
+                    <div class="max-w-md">
+                        <label class="block text-sm mb-2">Email <span class="text-black">*</span></label>
+                        <input type="email" id="email-input" class="w-full border-b border-black py-2 bg-transparent focus:outline-none text-sm">
+                        <div class="flex items-center gap-6 mt-6">
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="checkbox" id="newsletter-checkbox" class="w-4 h-4 border-gray-400">
+                                <span class="text-sm">Yes, subscribe me to your newsletter. <span class="text-black">*</span></span>
+                            </label>
+                            <button id="subscribe-btn" class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="flex justify-between items-end">
+                <div>
+                    <p class="footer-title">© 2035 BY KAY VAN HANS.</p>
+                    <p class="footer-title">Powered and secured by <a href="#" class="underline">Wix</a></p>
+                </div>
+                <div class="large-arrow text-black" style="transform: scaleX(-1) rotate(180deg);">↙</div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        $(document).ready(function() {
+            // Subscribe button functionality
+            $('#subscribe-btn').click(function() {
+                const email = $('#email-input').val().trim();
+                const isChecked = $('#newsletter-checkbox').is(':checked');
+                
+                if (!email) {
+                    alert('Please enter your email address.');
+                    $('#email-input').focus();
+                    return;
+                }
+                
+                // Basic email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    alert('Please enter a valid email address.');
+                    $('#email-input').focus();
+                    return;
+                }
+                
+                if (!isChecked) {
+                    alert('Please agree to subscribe to the newsletter.');
+                    return;
+                }
+                
+                alert('Thank you for subscribing with: ' + email);
+                $('#email-input').val('');
+                $('#newsletter-checkbox').prop('checked', false);
+            });
+
+            // Navigation button clicks - smooth scroll simulation
+            $('.nav-btn').click(function() {
+                const text = $(this).text();
+                switch(text) {
+                    case 'WORK':
+                        $('html, body').animate({
+                            scrollTop: $('section:eq(1)').offset().top - 80
+                        }, 800);
+                        break;
+                    case 'STORE':
+                        $('html, body').animate({
+                            scrollTop: $('section:eq(2)').offset().top - 80
+                        }, 800);
+                        break;
+                    case 'BIOGRAPHY':
+                        alert('Biography page coming soon!');
+                        break;
+                    case 'CONTACT':
+                        $('html, body').animate({
+                            scrollTop: $('footer').offset().top - 80
+                        }, 800);
+                        break;
+                }
+            });
+
+            // Cart icon click
+            $('header .rounded-full:last').click(function() {
+                alert('Your cart is empty.');
+            });
+
+            // Show buttons for exhibitions
+            $('.show-btn').click(function() {
+                const title = $(this).parent().find('h3').text();
+                alert('Opening exhibition: ' + title);
+            });
+
+            // Product card click
+            $('.product-card').parent().click(function() {
+                const productName = $(this).find('h3').text();
+                const price = $(this).find('p').text();
+                alert('Product: ' + productName + '\nPrice: ' + price);
+            });
+
+            // Policy links
+            $('footer a[href="#"]').click(function(e) {
+                e.preventDefault();
+                const linkText = $(this).text();
+                if (linkText !== 'Wix') {
+                    alert('Opening: ' + linkText);
+                } else {
+                    window.open('https://www.wix.com', '_blank');
+                }
+            });
+
+            // Logo click - scroll to top
+            $('header > div:first').click(function() {
+                $('html, body').animate({
+                    scrollTop: 0
+                }, 800);
+            }).css('cursor', 'pointer');
+        });
+    </script>
+</body>
+</html>
+</html>
